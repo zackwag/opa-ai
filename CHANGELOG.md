@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.7](https://github.com/zackwag/opa-ai/compare/v1.4.6...v1.4.7) (2026-12-05)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump dompurify from 3.4.17 to 3.5.1 ([#68](https://github.com/zackwag/opa-ai/issues/68)) ([b8f417e](https://github.com/zackwag/opa-ai/commit/b8f417ef39e2bc2a5309a6cb6c53b78eb7aecf71))
+
 ## [1.4.6](https://github.com/zackwag/opa-ai/compare/v1.4.5...v1.4.6) (2026-11-11)
 
 
